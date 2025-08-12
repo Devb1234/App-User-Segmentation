@@ -1,0 +1,7 @@
+numpy
+pandas
+plotly
+scikit-learn
+statsmodels
+nbformat>=4.2.0
+ipykernel
